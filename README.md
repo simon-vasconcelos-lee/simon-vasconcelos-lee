@@ -15,15 +15,17 @@ ChatGPT); and the **applied** one, creating and operating AI companies.
   shape the answers, everything is measured, dated and verifiable. And
   everything leads to action: where to appear, what to fix, and proof of what
   changed.
-- 🛠️ **[Simafri](https://simafri.com/)**: the technical ally of businesses in
-  42 countries. It creates, hosts and maintains their website, their
-  professional email, their management software, their custom applications,
-  their AI agents and their servers, and protects them from cyberattacks. Its
-  Serenity range industrialises with AI the all-inclusive subscription website,
-  a model I pioneered in 2013.
-- 📊 **[Stileex(x,y,z)](https://stileex.xyz/)**: a data house producing verified
-  data, published as continuous, machine-readable series and served to search
-  engines and AI systems through API and MCP.
+- 🛠️ **[Simafri](https://simafri.com/)**: the guardian of the online services of
+  businesses in 42 countries. It hosts and watches over their servers, their
+  applications and their websites, keeps them up to date and protects them from
+  cyberattacks. Four offers carry the brand: Simafri VPS, Simafri App Hosting,
+  web hosting and managed cybersecurity. It also builds their websites
+  (Serenity), their email (Simafri Suite), their software (Simafri ERP, Pléiade)
+  and their AI agents. Its Serenity range industrialises with AI the
+  all-inclusive subscription website, a model I pioneered in 2013.
+- 📊 **[Stileex](https://stileex.xyz/)**: measures how much RAM, CPU and disk
+  self-hosted software really needs, on a bench, and serves it to AI systems
+  through API and MCP.
 - 🎬 **[Stileex Pictures](https://stileex.pictures/)**: the animation studio I
   founded in 2023 and lead as creative director, behind JesusBYS and Ny Rabe,
   worlds followed by millions of fans around the world. I bring the ideas and
